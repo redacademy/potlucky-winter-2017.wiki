@@ -46,7 +46,7 @@ So for example if we had a Screen that we wanted to link to the NumberOfGuests S
 
 ```
 <Button
-  onPress={() => navigation.navigate('NumberOfGuests')}
+  onPress={() => this.props.navigation.navigate('NumberOfGuests')}
   title="Go To NumberOfGuests Screen"
 />
 ```
