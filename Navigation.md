@@ -51,6 +51,8 @@ So for example if we had a Screen that we wanted to link to the NumberOfGuests S
 />
 ```
 
+#### Note that our Screens have a ScreenContainer component that will be the component the navigation prop is sent to it by the Stack Navigator and we will be passing this prop down to the Screen component to access it in one of the displayed components.
+
 ## Adding a Tabbed Navigation Screen
 #### If we are added a Tabbed Navigation Screen we need to see if the Tabbed Navigator we want to add our screen to exists or not.  If it doesn't we will need to create and push a Tabbed Navigator to our Stack Navigator first.
 
