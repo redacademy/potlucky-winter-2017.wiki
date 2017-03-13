@@ -50,3 +50,54 @@ So for example if we had a Screen that we wanted to link to the NumberOfGuests S
   title="Go To NumberOfGuests Screen"
 />
 ```
+
+## Adding a Tabbed Navigation Screen
+#### If we are added a Tabbed Navigation Screen we need to see if the Tabbed Navigator we want to add our screen to exists or not.  If it doesn't we will need to create and push a Tabbed Navigator to our Stack Navigator first.
+
+Below is an example TabNavigator:
+```javascript
+const HomeScreenNavigator = TabNavigator(
+  {
+    Account: { screen: AccountScreen },
+    MyPotlucks: { screen: MyPotLucksScreen },
+    CreatePotluck: { screen: CreatePotluckScreen },
+  },
+  {
+    initialRouteName: 'Account',
+  }
+)
+```
+
+If we add the HomeScreenNavigator to our root Stack Navigator we can navigate to it just like any other Screen in the Stack, and the Tab Navigator will load our initialRouteName Screen component.
+
+### Adding a Tab to an existing Tab Navigator
+To add a tab to an existing Tab Navigator just simply add it as a new property to the Tab Navigator
+
+So if we have 
+```javascript
+const HomeScreenNavigator = TabNavigator(
+  {
+    Account: { screen: AccountScreen },
+    MyPotlucks: { screen: MyPotLucksScreen },
+  },
+  {
+    initialRouteName: 'Account',
+  }
+)
+```
+
+and we want to add the CreatePotlucksScreen we simply add it as below
+```javascript
+const HomeScreenNavigator = TabNavigator(
+  {
+    Account: { screen: AccountScreen },
+    MyPotlucks: { screen: MyPotLucksScreen },
+    CreatePotluck: { screen: CreatePotluckScreen },
+  },
+  {
+    initialRouteName: 'Account',
+  }
+)
+```
+
+The Tab Navigator will show all the tabs on the bottom of the screen and will handle the navigation when clicking on a specific tab for us.
