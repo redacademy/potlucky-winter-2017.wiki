@@ -22,14 +22,16 @@ import LoginForm from 'js/components/LoginForm
 class Generic extends Gandalf {
   constructor() {
     const fields = {
-      name: {
+      name: { // This is the name you use to reference this Text Input.
         component: TextInput,
-        validators: ['required'],
+        validators: ['required'], 
+        // This is the requirements that Gandalf look for. Currently only supports 'email', 'required', 'numeric'
         errorPropName: 'error',
         onChangeHandler: 'onChangeText',
+        // This function lets Gandalf react to the new onChange function name in React Native.
         props: {
-          placeholder: '',
-          style: styles.login
+          placeholder: '', // This is the placeholder text for the text input.
+          style: styles.login // This is what initial styles you want it to have.
         },
         getValueInOnChange: (text) => text,
         debounce: 500,
@@ -40,9 +42,8 @@ class Generic extends Gandalf {
   handleSubmit() {
     const data = this.getCleanFormData();
     if (!data) return;
-    // Submit to REDUX here
+    // Here is where you would hook up redux to it.
     console.log('goin\' to REDUX', data);
-    return data;
   }
   render() {
     const fields = this.state.fields;
@@ -54,6 +55,7 @@ class Generic extends Gandalf {
           </View>
           <View style={styles.errorContainer} >
             <Text style={styles.errorMessage}>
+               // This allows for conditional rending of error messages if there are any.
               {fields.name.errorMessage && fields.name.errorMessage}
             </Text>
           </View>
