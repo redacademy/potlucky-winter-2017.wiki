@@ -1,8 +1,6 @@
-Contents:
-
 - [[Home]]
 #### Git Flow Procedures
 - [[Git Flow]]
-#### Pages
+#### Project Infos
 - [[Navigation]]
 - [[Validating Forms]]
