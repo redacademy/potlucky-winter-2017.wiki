@@ -45,9 +45,6 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
                     },
                     "userId5": {
                         "meal": "mealName2"
-                    },
-                    "userId7": {
-                        // may need empty keys in here for scaffolding
                     }
                 }
             }
