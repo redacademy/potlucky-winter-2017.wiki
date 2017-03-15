@@ -7,7 +7,7 @@ The app Pot Lucky uses for its persistence layer the database platform Firebase.
 An important thing to note is that Firebase uses nested objects of ID keys rather than arrays for its structure.  This is to ensure data can be accessed by query strings of constructed object keys.
 i.e. databaseURL/userDetails/userId/{userObject}
 
-In the code below `userId`, `potLuckId`, `courseId` and `mealId` refer to Firebase generated ID keys.
+In the code below `userId`, `potLuckId`, `courseId` `guestId` and `mealId` refer to Firebase generated ID keys.
 
 ### Users
 
@@ -56,9 +56,9 @@ In the code below `userId`, `potLuckId`, `courseId` and `mealId` refer to Fireba
     // initial object of invited guest emails - one-to-one on potLuckId
     "potLuckInvites": {
         "potLuckId1":{
-            "guest1": "emailAddress1",
-            "guest2": "emailAddress2",
-            "guest3": "emailAddress3"
+            "guestId1": "emailAddress1",
+            "guestId2": "emailAddress2",
+            "guestId3": "emailAddress3"
         }
     },
 
