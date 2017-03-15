@@ -98,7 +98,7 @@ i.e. databaseURL/userDetails/userId/{userObject}
 
 ### Pot Luck course names, i.e. Salad
     "courses": {
-        "courseID": {
+        "courseId": {
           "courseName": "courseName"
         }
     }
