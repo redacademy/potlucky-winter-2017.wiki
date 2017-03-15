@@ -29,23 +29,23 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
       }
     },
 
-   // food for potLucks - one-to-one on potLuckId, FK on courseId, FK on usersIds
-   "potLuckFood": {
-      "potLuckId": {
-        "courseId": {
-          "mealId1": {
-            "userId1": true,
-            "meal": "mealName1"
-          },
-          "mealId2": {
-            "userId5": true,
-            "meal": "mealName2"
-          },
-          "mealId3": {
-            // may need empty keys in here for scaffolding
-          }
+    // food for potLucks - one-to-one on potLuckId, FK on courseId, FK on usersIds
+    "potLuckFood": {
+        "potLuckId": {
+            "courseId": {
+                "mealId1": {
+                    "userId1": true,
+                    "meal": "mealName1"
+                },
+                "mealId2": {
+                    "userId5": true,
+                    "meal": "mealName2"
+                },
+                "mealId3": {
+                    // may need empty keys in here for scaffolding
+                }
+            }
         }
-      }
     },
 
     // email object of invited guest emails - linked on potLuckId
