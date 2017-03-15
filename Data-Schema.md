@@ -36,22 +36,24 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
 
     // food for potLucks - one-to-one on potLuckId, FK on courseId, FK on usersIds
     "potLuckFood": {
-    "potLuckId1": {
-        "APPETIZER": {
-            "desiredDishCount": 5,
-            "assignments": {
-                "userId1": {
-                    "meal": "mealName1"
-                },
-                "userId5": {
-                    "meal": "mealName2"
-                },
-                "userId7": {
-                    // may need empty keys in here for scaffolding
+        "potLuckId1": {
+            "APPETIZER": {
+                "desiredDishCount": 5,
+                "assignments": {
+                    "userId1": {
+                        "meal": "mealName1"
+                    },
+                    "userId5": {
+                        "meal": "mealName2"
+                    },
+                    "userId7": {
+                        // may need empty keys in here for scaffolding
+                    }
                 }
             }
         }
     },
+
 
     // initial object of invited guest emails - one-to-one on potLuckId
     "potLuckInvites": {
