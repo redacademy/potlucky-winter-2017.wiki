@@ -2,13 +2,16 @@
 
 ## Organization
 
-The app Pot Lucky uses for it's persistence layer the database platform Firebase. As Firebase uses JSON to hold data, this requires a JSON structured approach to the data schema.  While this JSON object is in reality a one object with a collection of nested child objects for the purposes of this Wiki the child components will be shown separately, organized by functional area.
+The app Pot Lucky uses for its persistence layer the database platform Firebase. As Firebase uses JSON to hold data, this requires a JSON structured approach to the data schema.  While this JSON object is in reality a one object with a collection of nested child objects for the purposes of this Wiki the child components will be shown separately, organized by functional area.
+
+An important thing to note is that Firebase uses nested objects associated by keys rather than arrays for its structure.  This is to ensure data can be accessed by query strings constructed object keys.
+i.e. databaseURL/userDetails/userId
 
 ### Users
 
     // user meta data associated the with Firebase users by userId
     "userDetails": {
-        "userID": {
+        "userId": {
             "firstName": "Bilbo",
             "lastName": "Baggins"
         }
@@ -48,7 +51,7 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
         }
     },
 
-    // email object of invited guest emails - linked on potLuckId
+    // initial object of invited guest emails - one-to-one on potLuckId
     "potLuckInvites": {
         "potLuckId":{
             "guest1": "emailAddress1",
@@ -57,7 +60,7 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
         }
     },
 
-    // confirmed guests for potLuck - linked on potLuckId, FK on usersIds
+    // confirmed guests for potLuck - one-to-one on potLuckId, FK on usersIds
     "potLuckGuests": {
         "potLuckId": {
             "userId1": {
@@ -81,7 +84,7 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
 
 ### User Pot Luck list 
 
-    // for getting a list of pot lucks for each user
+    // for getting a list of pot lucks for each user - initial scene of user pot lucks
     "userPotLucks":{
         "userId1": {
             "potLuckId1": true,
