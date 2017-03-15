@@ -6,7 +6,7 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
 
 ### Users
 
-    // User meta data connected the Firebase users by userId
+    // user meta data associated the with Firebase users by userId
     "userDetails": {
         "userID": {
             "firstName": "Bilbo",
