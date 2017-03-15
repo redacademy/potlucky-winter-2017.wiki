@@ -7,11 +7,13 @@ The app Pot Lucky uses for its persistence layer the database platform Firebase.
 An important thing to note is that Firebase uses nested objects of ID keys rather than arrays for its structure.  This is to ensure data can be accessed by query strings of constructed object keys.
 i.e. databaseURL/userDetails/userId/{userObject}
 
+In the code below userId, potLuckId, courseId and mealId refer to Firebase generated ID keys.
+
 ### Users
 
     // user meta data associated the with Firebase users by userId
     "userDetails": {
-        "userId": {
+        "userId1": {
             "firstName": "Bilbo",
             "lastName": "Baggins"
         }
@@ -21,8 +23,8 @@ i.e. databaseURL/userDetails/userId/{userObject}
 
     // potLucks - origin of potLuckId and pot luck info
     "potLucks": {
-        "potLuckId": {
-            "userId": true,
+        "potLuckId1": {
+            "userId1": true,
             "name": "Pot Luck 1",
             "theme": "The theme for our pot luck is Star Wars",
             "date": "2017-03-31",
@@ -34,8 +36,8 @@ i.e. databaseURL/userDetails/userId/{userObject}
 
     // food for potLucks - one-to-one on potLuckId, FK on courseId, FK on usersIds
     "potLuckFood": {
-        "potLuckId": {
-            "courseId": {
+        "potLuckId1": {
+            "courseId1": {
                 "mealId1": {
                     "userId1": true,
                     "meal": "mealName1"
@@ -53,7 +55,7 @@ i.e. databaseURL/userDetails/userId/{userObject}
 
     // initial object of invited guest emails - one-to-one on potLuckId
     "potLuckInvites": {
-        "potLuckId":{
+        "potLuckId1":{
             "guest1": "emailAddress1",
             "guest2": "emailAddress2",
             "guest3": "emailAddress3"
@@ -62,7 +64,7 @@ i.e. databaseURL/userDetails/userId/{userObject}
 
     // confirmed guests for potLuck - one-to-one on potLuckId, FK on usersIds
     "potLuckGuests": {
-        "potLuckId": {
+        "potLuckId1": {
             "userId1": {
                 "inviteIssued": true,
                 "inviteIssueDate": "2017-03-10",
@@ -98,7 +100,7 @@ i.e. databaseURL/userDetails/userId/{userObject}
 
 ### Pot Luck course names, i.e. Salad
     "courses": {
-        "courseId": {
+        "courseId1": {
           "courseName": "courseName"
         }
     }
