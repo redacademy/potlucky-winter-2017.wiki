@@ -9,8 +9,8 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
     // User meta data connected the Firebase users by userId
     "userDetails": {
         "userID": {
-        "firstName": "Bilbo",
-        "lastName": "Baggins"
+            "firstName": "Bilbo",
+            "lastName": "Baggins"
         }
     },
 
@@ -18,15 +18,15 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
 
     // potLucks - origin of potLuckId and pot luck info
     "potLucks": {
-      "potLuckId": {
-        "userId": true,
-        "name": "Pot Luck 1",
-        "theme": "The theme for our pot luck is Star Wars",
-        "date": "2017-03-31",
-        "arriveTime": "15:00",
-        "serveTime": "15:30",
-        "location": "At my house, some address"
-      }
+        "potLuckId": {
+            "userId": true,
+            "name": "Pot Luck 1",
+            "theme": "The theme for our pot luck is Star Wars",
+            "date": "2017-03-31",
+            "arriveTime": "15:00",
+            "serveTime": "15:30",
+            "location": "At my house, some address"
+        }
     },
 
     // food for potLucks - one-to-one on potLuckId, FK on courseId, FK on usersIds
@@ -50,33 +50,33 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
 
     // email object of invited guest emails - linked on potLuckId
     "potLuckInvites": {
-      "potLuckId":{
-        "guest1": "emailAddress1",
-        "guest2": "emailAddress2",
-        "guest3": "emailAddress3"
-      }
+        "potLuckId":{
+            "guest1": "emailAddress1",
+            "guest2": "emailAddress2",
+            "guest3": "emailAddress3"
+        }
     },
 
     // confirmed guests for potLuck - linked on potLuckId, FK on usersIds
     "potLuckGuests": {
-      "potLuckId": {
-        "userId1": {
-          "inviteIssued": true,
-          "inviteIssueDate": "2017-03-10",
-          "inviteAccepted": false,
-          "inviteAcceptedDate": null,
-          "inviteCancelled": null,
-          "inviteCancelledDate": null
-        },
-        "userId2": {
-          "inviteIssued": true,
-          "inviteIssueDate": "2017-03-10",
-          "inviteAccepted": true,
-          "inviteAcceptedDate": "2017-03-15",
-          "inviteCancelled": null,
-          "inviteCancelledDate": null
+        "potLuckId": {
+            "userId1": {
+                "inviteIssued": true,
+                "inviteIssueDate": "2017-03-10",
+                "inviteAccepted": false,
+                "inviteAcceptedDate": null,
+                "inviteCancelled": null,
+                "inviteCancelledDate": null
+            },
+            "userId2": {
+                "inviteIssued": true,
+                "inviteIssueDate": "2017-03-10",
+                "inviteAccepted": true,
+                "inviteAcceptedDate": "2017-03-15",
+                "inviteCancelled": null,
+                "inviteCancelledDate": null
+            }
         }
-      }
     },
 
 ## User Pot Luck list 
