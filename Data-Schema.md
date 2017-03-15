@@ -79,7 +79,7 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
         }
     },
 
-## User Pot Luck list 
+### User Pot Luck list 
 
     // for getting a list of pot lucks for each user
     "userPotLucks":{
@@ -93,7 +93,7 @@ The app Pot Lucky uses for it's persistence layer the database platform Firebase
         }
     },
 
-## Pot Luck course names, i.e. Salad
+### Pot Luck course names, i.e. Salad
     "courses": {
         "courseID": {
           "courseName": "courseName"
