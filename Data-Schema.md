@@ -102,3 +102,7 @@ i.e. databaseURL/userDetails/userId/{userObject}
           "courseName": "courseName"
         }
     }
+
+## Further Reference
+
+[Google Docs - Firebase Data Structure](https://firebase.google.com/docs/database/web/structure-data)
