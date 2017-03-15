@@ -36,17 +36,17 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
 
     // food for potLucks - one-to-one on potLuckId, FK on courseId, FK on usersIds
     "potLuckFood": {
-        "potLuckId1": {
-            "courseId1": {
-                "mealId1": {
-                    "userId1": true,
+    "potLuckId1": {
+        "APPETIZER": {
+            "desiredDishCount": 5,
+            "assignments": {
+                "userId1": {
                     "meal": "mealName1"
                 },
-                "mealId2": {
-                    "userId5": true,
+                "userId5": {
                     "meal": "mealName2"
                 },
-                "mealId3": {
+                "userId7": {
                     // may need empty keys in here for scaffolding
                 }
             }
