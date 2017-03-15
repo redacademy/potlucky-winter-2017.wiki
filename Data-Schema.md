@@ -98,13 +98,6 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
         }
     },
 
-### Pot Luck course names, i.e. Salad
-    "courses": {
-        "courseId1": {
-          "courseName": "courseName"
-        }
-    }
-
 ## Reference
 
 [Google Docs - Firebase Data Structure](https://firebase.google.com/docs/database/web/structure-data)
