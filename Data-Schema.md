@@ -103,6 +103,6 @@ i.e. databaseURL/userDetails/userId/{userObject}
         }
     }
 
-## Further Reference
+## Reference
 
 [Google Docs - Firebase Data Structure](https://firebase.google.com/docs/database/web/structure-data)
