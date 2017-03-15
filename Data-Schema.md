@@ -4,8 +4,8 @@
 
 The app Pot Lucky uses for its persistence layer the database platform Firebase. As Firebase uses JSON to hold data, this requires a JSON structured approach to the data schema.  While this JSON object is in reality a one object with a collection of nested child objects for the purposes of this Wiki the child components will be shown separately, organized by functional area.
 
-An important thing to note is that Firebase uses nested objects associated by keys rather than arrays for its structure.  This is to ensure data can be accessed by query strings constructed object keys.
-i.e. databaseURL/userDetails/userId
+An important thing to note is that Firebase uses nested objects of ID keys rather than arrays for its structure.  This is to ensure data can be accessed by query strings of constructed object keys.
+i.e. databaseURL/userDetails/userId/{userObject}
 
 ### Users
 
