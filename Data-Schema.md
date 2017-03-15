@@ -2,13 +2,100 @@
 
 ## Organisation
 
-The app Pot Lucky uses for it's persistence layer the database platform Firebase. As Firebase uses JSON to hold data this requires a JSON structured approach to the data schema.  While this JSON object is in reality a series of nested objects for the purposes of this Wiki the child components will be shown separately, organized by functional area.
+The app Pot Lucky uses for it's persistence layer the database platform Firebase. As Firebase uses JSON to hold data, this requires a JSON structured approach to the data schema.  While this JSON object is in reality a series of nested objects for the purposes of this Wiki the child components will be shown separately, organized by functional area.
 
-### Users - User meta data connected the Firebase users by userId
+### Users
 
+    // User meta data connected the Firebase users by userId
     "userDetails": {
         "userID": {
         "firstName": "Bilbo",
         "lastName": "Baggins"
         }
     },
+
+### Pot Lucks
+
+    // potLucks - origin of potLuckId and pot luck info
+    "potLucks": {
+      "potLuckId": {
+        "userId": true,
+        "name": "Pot Luck 1",
+        "theme": "The theme for our pot luck is Star Wars",
+        "date": "2017-03-31",
+        "arriveTime": "15:00",
+        "serveTime": "15:30",
+        "location": "At my house, some address"
+      }
+    },
+
+   // food for potLucks - one-to-one on potLuckId, FK on courseId, FK on usersIds
+   "potLuckFood": {
+      "potLuckId": {
+        "courseId": {
+          "mealId1": {
+            "userId1": true,
+            "meal": "mealName1"
+          },
+          "mealId2": {
+            "userId5": true,
+            "meal": "mealName2"
+          },
+          "mealId3": {
+            // may need empty keys in here for scaffolding
+          }
+        }
+      }
+    },
+
+    // email object of invited guest emails - linked on potLuckId
+    "potLuckInvites": {
+      "potLuckId":{
+        "guest1": "emailAddress1",
+        "guest2": "emailAddress2",
+        "guest3": "emailAddress3"
+      }
+    },
+
+    // confirmed guests for potLuck - linked on potLuckId, FK on usersIds
+    "potLuckGuests": {
+      "potLuckId": {
+        "userId1": {
+          "inviteIssued": true,
+          "inviteIssueDate": "2017-03-10",
+          "inviteAccepted": false,
+          "inviteAcceptedDate": null,
+          "inviteCancelled": null,
+          "inviteCancelledDate": null
+        },
+        "userId2": {
+          "inviteIssued": true,
+          "inviteIssueDate": "2017-03-10",
+          "inviteAccepted": true,
+          "inviteAcceptedDate": "2017-03-15",
+          "inviteCancelled": null,
+          "inviteCancelledDate": null
+        }
+      }
+    },
+
+## User Pot Luck list 
+
+    // for getting a list of pot lucks for each user
+    "userPotLucks":{
+        "userId1": {
+            "potLuckId1": true,
+            "potLuckId2": true,
+            "potLuckId3": true
+        },
+        "userId2": {
+          "potLuckId1": true
+        }
+    },
+
+## Pot Luck course names, i.e. Salad
+    "courses": {
+        "courseID": {
+          "courseName": "courseName"
+        }
+    }
