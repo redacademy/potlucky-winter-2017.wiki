@@ -1,8 +1,8 @@
 # Data Schema for Pot Lucky
 
-## Organisation
+## Organization
 
-The app Pot Lucky uses for it's persistence layer the database platform Firebase. As Firebase uses JSON to hold data, this requires a JSON structured approach to the data schema.  While this JSON object is in reality a series of nested objects for the purposes of this Wiki the child components will be shown separately, organized by functional area.
+The app Pot Lucky uses for it's persistence layer the database platform Firebase. As Firebase uses JSON to hold data, this requires a JSON structured approach to the data schema.  While this JSON object is in reality a one object with a collection of nested child objects for the purposes of this Wiki the child components will be shown separately, organized by functional area.
 
 ### Users
 
