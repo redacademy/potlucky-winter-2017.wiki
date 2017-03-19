@@ -88,12 +88,20 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
     // for getting a list of pot lucks for each user - initial scene of user pot lucks
     "userPotLucks":{
         "userId1": {
-            "potLuckId1": true,
-            "potLuckId2": true,
-            "potLuckId3": true
+            "potLuckId1": {
+                "isHost": false,
+                "potLuckDate": "2017-04-01"
+            },
+            "potLuckId2": {
+                "isHost": true,
+                "potLuckDate: "2017-03-12"
+            }
         },
         "userId2": {
-          "potLuckId1": true
+            "potLuckId1": {
+                "isHost": true,
+                "potLuckDate": "2017-04-01"
+            }
         }
     },
 
