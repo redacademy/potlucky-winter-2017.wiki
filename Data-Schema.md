@@ -52,7 +52,6 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
         }
     },
 
-
     // initial object of invited guest emails - one-to-one on potLuckId
     "potLuckInvites": {
         "potLuckId1":{
