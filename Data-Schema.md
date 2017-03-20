@@ -25,12 +25,13 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
     "potLucks": {
         "potLuckId1": {
             "userId1": true,
-            "name": "Pot Luck 1",
+            "title": "Pot Luck 1",
             "theme": "The theme for our pot luck is Star Wars",
-            "date": "2017-03-31",
+            "eventDate": "2017-03-31",
             "arriveTime": "15:00",
             "serveTime": "15:30",
-            "location": "At my house, some address"
+            "location": "At my house, some address",
+            "description": "This is the description. It's awesome."
         }
     },
 
@@ -90,17 +91,26 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
         "userId1": {
             "potLuckId1": {
                 "isHost": false,
-                "potLuckDate": "2017-04-01"
+                "isNew": true,
+                "eventDate": "2017-04-01",
+                "description": "This is the description. It's awesome.",
+                "title": "Pot Luck 1"
             },
             "potLuckId2": {
                 "isHost": true,
-                "potLuckDate: "2017-03-12"
+                "isNew": true,
+                "potLuckDate: "2017-03-12",
+                "description": "This is another description. It's also awesome.",
+                "title": "Pot Luck 2"
             }
         },
         "userId2": {
             "potLuckId1": {
                 "isHost": true,
-                "potLuckDate": "2017-04-01"
+                "isNew": false,
+                "eventDate": "2017-04-01",
+                "description": "This is the description. It's awesome.",
+                "title": "Pot Luck 1"
             }
         }
     },
