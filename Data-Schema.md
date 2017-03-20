@@ -42,10 +42,10 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
                 "desiredDishCount": 5,
                 "assignments": {
                     "userId1": {
-                        "meal": "mealName1"
+                        "dish": "dishName1"
                     },
                     "userId5": {
-                        "meal": "mealName2"
+                        "dish": "dishName2"
                     }
                 }
             }
