@@ -98,7 +98,7 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
             "potLuckId2": {
                 "isHost": true,
                 "isNew": true,
-                "potLuckDate: "2017-03-12",
+                "eventDate: "2017-03-12",
                 "description": "This is another description. It's also awesome.",
                 "title": "Pot Luck 2"
             }
