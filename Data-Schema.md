@@ -38,8 +38,9 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
     // food for potLucks - one-to-one on potLuckId, FK on courseId, FK on usersIds
     "potLuckFood": {
         "potLuckId1": {
+            totalDishCount: 10,
             "APPETIZER": {
-                "desiredDishCount": 5,
+                "desiredDishCount": 3,
                 "assignments": {
                     "userId1": {
                         "dish": "dishName1"
