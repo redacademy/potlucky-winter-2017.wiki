@@ -56,9 +56,12 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
     // initial object of invited guest emails - one-to-one on potLuckId
     "potLuckInvites": {
         "potLuckId1":{
-            "guestId1": "emailAddress1",
-            "guestId2": "emailAddress2",
-            "guestId3": "emailAddress3"
+            "eventDate": "2017-03-10",
+            "guests": {
+                "guestId1": "emailAddress1",
+                "guestId2": "emailAddress2",
+                "guestId3": "emailAddress3"
+            }
         }
     },
 
