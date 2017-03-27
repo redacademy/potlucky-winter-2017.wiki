@@ -73,16 +73,16 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
                 "inviteIssueDate": "2017-03-10",
                 "inviteAccepted": false,
                 "inviteAcceptedDate": null,
-                "inviteCancelled": null,
-                "inviteCancelledDate": null
+                "inviteDeclined": null,
+                "inviteDeclinedDate": null
             },
             "userId2": {
                 "inviteIssued": true,
                 "inviteIssueDate": "2017-03-10",
                 "inviteAccepted": true,
                 "inviteAcceptedDate": "2017-03-15",
-                "inviteCancelled": null,
-                "inviteCancelledDate": null
+                "inviteDeclined": null,
+                "inviteDeclinedDate": null
             }
         }
     },
