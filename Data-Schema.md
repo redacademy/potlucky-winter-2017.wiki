@@ -31,7 +31,11 @@ In the code below `userId`, `potLuckId`, `courseId`, `guestId` and `mealId` refe
             "arriveTime": "15:00",
             "serveTime": "15:30",
             "location": "At my house, some address",
-            "description": "This is the description. It's awesome."
+            "description": "This is the description. It's awesome.",
+            "coordinates": {
+                               "lat": 49.3456,
+                               "lng": -123.4567
+                           }
         }
     },
 
